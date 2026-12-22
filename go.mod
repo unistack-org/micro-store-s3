@@ -3,7 +3,7 @@ module go.unistack.org/micro-store-s3/v3
 go 1.26.0
 
 require (
-	github.com/gabriel-vasile/mimetype v1.4.16
+	github.com/gabriel-vasile/mimetype v1.4.17
 	github.com/minio/minio-go/v7 v7.4.1
 	go.unistack.org/micro/v3 v3.11.51
 )
